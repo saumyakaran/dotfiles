@@ -7,7 +7,7 @@ update_check: true # Enable automatic update check.
 bars:
   primary-bar:
     enabled: true
-    screens: ["primary"]
+    screens: ["*"]
     class_name: "yasb-bar"
     alignment:
       position: "top"

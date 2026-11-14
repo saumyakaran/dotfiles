@@ -59,17 +59,31 @@ bar:
   enabled: false # Using YASB
 
 workspaces:
+  # bind_to_monitor: 0 = leftmost screen (LG), 1 = next one to the right (laptop panel).
+  # If a bound monitor is not connected, GlazeWM falls back to a monitor that exists.
   - name: '1'
     display_name: 'GAME'
+    bind_to_monitor: 0
     keep_alive: true
   - name: '2'
     display_name: 'WEB'
+    bind_to_monitor: 0
     keep_alive: true
   - name: '3'
     display_name: 'MUSIC'
+    bind_to_monitor: 0
     keep_alive: true
   - name: '4'
     display_name: 'CODE'
+    bind_to_monitor: 0
+    keep_alive: true
+  - name: '5'
+    display_name: 'SIDE'
+    bind_to_monitor: 1
+    keep_alive: true
+  - name: '6'
+    display_name: 'CHAT'
+    bind_to_monitor: 1
     keep_alive: true
 
 window_rules:
@@ -146,6 +160,16 @@ keybindings:
     bindings: ['alt+3']
   - commands: ['focus --workspace 4']
     bindings: ['alt+4']
+  - commands: ['focus --workspace 5']
+    bindings: ['alt+5']
+  - commands: ['focus --workspace 6']
+    bindings: ['alt+6']
+
+  # ── Send the whole focused workspace to the other display ───
+  - commands: ['move-workspace --direction left']
+    bindings: ['alt+ctrl+shift+h']
+  - commands: ['move-workspace --direction right']
+    bindings: ['alt+ctrl+shift+l']
 
   # ── Move window to workspace ────────────────────────────────
   - commands: ['move --workspace 1', 'focus --workspace 1']
@@ -156,6 +180,10 @@ keybindings:
     bindings: ['alt+shift+3']
   - commands: ['move --workspace 4', 'focus --workspace 4']
     bindings: ['alt+shift+4']
+  - commands: ['move --workspace 5', 'focus --workspace 5']
+    bindings: ['alt+shift+5']
+  - commands: ['move --workspace 6', 'focus --workspace 6']
+    bindings: ['alt+shift+6']
 
   # ── Layout ─────────────────────────────────────────────────
   - commands: ['toggle-floating --centered']
