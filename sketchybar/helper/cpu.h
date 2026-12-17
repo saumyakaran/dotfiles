@@ -84,13 +84,13 @@ static inline void cpu_update(struct cpu* cpu) {
 
     char color[16];
     if (total_perc >= .7) {
-      snprintf(color, 16, "0xffed8796");
+      snprintf(color, 16, "0xffbf616a");
     } else if (total_perc >= .3) {
-      snprintf(color, 16, "0xfff5a97f");
+      snprintf(color, 16, "0xffd08770");
     } else if (total_perc >= .1) {
-      snprintf(color, 16, "0xffeed49f");
+      snprintf(color, 16, "0xffebcb8b");
     } else {
-      snprintf(color, 16, "0xffcad3f5");
+      snprintf(color, 16, "0xffeceff4");
     }
 
     snprintf(cpu->command, 256, "--push cpu.sys %.2f "
