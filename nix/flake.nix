@@ -130,6 +130,7 @@
           ".config/tmux/tmux.conf".source = ../tmux/tmux.conf;
           ".config/tmux/tmux.reset.conf".source = ../tmux/tmux.reset.conf;
           ".config/ghostty/config".source = ../ghostty/config;
+          ".config/ghostty/shaders".source = ../ghostty/shaders;
           ".config/aerospace/aerospace.toml".source = ../aerospace/aerospace.toml;
           ".config/aerospace/scripts".source = ../aerospace/scripts;
           ".config/lazygit".source = ../lazygit;

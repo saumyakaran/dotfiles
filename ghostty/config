@@ -13,3 +13,12 @@ background-blur-radius = 0
 command = /bin/zsh -lc 'if command -v tmux >/dev/null 2>&1; then tmux attach || tmux new-session; else exec ${SHELL:-/bin/zsh}; fi'
 confirm-close-surface = false
 custom-shader = ~/.config/ghostty/shaders/cursor_smear_fade.glsl
+cursor-style = bar
+cursor-style-blink = false
+font-thicken = true
+adjust-cell-height = 10%
+window-save-state = always
+macos-icon = custom-style
+macos-icon-ghost-color = #eceff4
+macos-icon-screen-color = #242933,#3b4252
+keybind = global:ctrl+backquote=toggle_quick_terminal
