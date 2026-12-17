@@ -1,28 +1,28 @@
 #!/usr/bin/env sh
 
-# Catppuccin Macchiato Color Palette
-BLACK=0xff181926    # Crust
-WHITE=0xffcad3f5    # Text
-RED=0xffed8796
-GREEN=0xffa6da95
-BLUE=0xff8aadf4
-YELLOW=0xffeed49f
-ORANGE=0xfff5a97f
-MAGENTA=0xffc6a0f6
-GREY=0xff939ab7     # Overlay2
+# Nord Color Palette
+BLACK=0xff242933
+WHITE=0xffeceff4
+RED=0xffbf616a
+GREEN=0xffa3be8c
+BLUE=0xff88c0d0
+YELLOW=0xffebcb8b
+ORANGE=0xffd08770
+MAGENTA=0xffb48ead
+GREY=0xff7b88a1
 TRANSPARENT=0x00000000
 
-# Macchiato specific
-BASE=0xff24273a
-MANTLE=0xff1e2030
-SURFACE0=0xff363a4f
-SURFACE1=0xff494d64
-SURFACE2=0xff5b6078
-SUBTEXT0=0xffa5adcb
-SUBTEXT1=0xffb8c0e0
+# Nord Polar Night surfaces
+BASE=0xff2e3440
+MANTLE=0xff272c36
+SURFACE0=0xff3b4252
+SURFACE1=0xff434c5e
+SURFACE2=0xff4c566a
+SUBTEXT0=0xffd8dee9
+SUBTEXT1=0xffe5e9f0
 
 # General bar colors
-BAR_COLOR=0xcc24273a          # Macchiato Base (~80% opacity)
+BAR_COLOR=0xcc2e3440          # Nord0 (~80% opacity)
 ICON_COLOR=$WHITE
 LABEL_COLOR=$WHITE
 ACCENT_COLOR=$BLUE

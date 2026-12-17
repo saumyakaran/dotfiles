@@ -15,12 +15,11 @@ This creates:
 
 ```bash
 ~/.config/ghostty/config -> dotfiles/ghostty/config
-~/.config/ghostty/themes -> dotfiles/ghostty/themes
 ```
 
 3. **macOS users**
    Ghostty does not use `~/.config` by default on macOS. You’ll need a one-time bridge linking
-   `~/Library/Application\ Support/com.mitchellh.ghostty/{config,themes}` to `~/.config/ghostty/...`.
+   `~/Library/Application\ Support/com.mitchellh.ghostty/config` to `~/.config/ghostty/config`.
 
 See the [README](../README) for details.
 
@@ -31,5 +30,5 @@ This ensures proper rendering of icons and glyphs.
 
 4. **Themes**
 
-This setup uses the [Catppuccin](https://catppuccin.com/) Mocha theme.
-You can switch themes in the config file or add more under the `themes/` directory.
+This setup uses the built-in [Nord](https://www.nordtheme.com/) theme (light/dark follows macOS).
+You can switch themes in the config file (`ghostty +list-themes` shows what's built in).

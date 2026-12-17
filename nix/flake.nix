@@ -13,11 +13,6 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    walls = {
-      url = "github:hubertetcetera/walls-catppuccin-mocha";
-      flake = false;
-    };
   };
 
   outputs = {
@@ -90,14 +85,6 @@
         tree
         jq
 
-        # Media & YouTube
-        mpv # Media player
-        ncspot
-        youtube-tui
-
-        # Message & Chat
-        discordo
-
         # Other
         nerd-fonts.jetbrains-mono
         cmatrix
@@ -142,15 +129,12 @@
           ".config/nvim".source = ../nvim;
           ".config/tmux/tmux.conf".source = ../tmux/tmux.conf;
           ".config/tmux/tmux.reset.conf".source = ../tmux/tmux.reset.conf;
-          ".config/tmux/theme-auto-sync.sh".source = ../tmux/theme-auto-sync.sh;
           ".config/ghostty/config".source = ../ghostty/config;
-          ".config/ghostty/themes".source = ../ghostty/themes;
           ".config/aerospace/aerospace.toml".source = ../aerospace/aerospace.toml;
           ".config/aerospace/scripts".source = ../aerospace/scripts;
           ".config/lazygit".source = ../lazygit;
           ".hammerspoon".source = ../hammerspoon;
           ".config/sketchybar".source = ../sketchybar;
-          ".config/youtube-tui".source = ../youtube-tui;
         };
 
         # Packages
@@ -219,7 +203,6 @@
 
           # Browsers & Communication
           "brave-browser"
-          "superhuman"
           "beeper"
 
           # Productivity
@@ -248,7 +231,7 @@
 
         onActivation = {
           autoUpdate = true;
-          cleanup = "zap";
+          cleanup = "none"; # nix-darwin's zap/uninstall passes `brew bundle --cleanup`, which Homebrew 7 removed
         };
       };
     };
@@ -291,7 +274,6 @@
         extraSpecialArgs = {inherit inputs;};
         modules = [
           (mkHomeConfig (mkPkgs systems.linux))
-          ./modules/walls.nix
         ];
       };
     };
@@ -320,7 +302,6 @@
             users.${username} = {
               imports = [
                 (mkHomeConfig (mkPkgs systems.darwin))
-                ./modules/walls.nix
               ];
             };
           };
